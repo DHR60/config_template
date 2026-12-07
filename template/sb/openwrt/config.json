@@ -57,6 +57,9 @@
         "domain": [
           "basic-static-server.infinitynewtab.com"
         ],
+        "domain_suffix": [
+          "mshome.net"
+        ],
         "action": "predefined",
         "rcode": "NXDOMAIN"
       },
@@ -263,9 +266,11 @@
     }
   ],
   "outbounds": [],
+  "endpoints": [],
   "route": {
     "default_domain_resolver": {
-      "server": "dns-local"
+      "server": "dns-local",
+      "strategy": "prefer_ipv6"
     },
     "rules": [
       {
@@ -297,7 +302,7 @@
         "ip_cidr": [
           "192.168.0.0/16",
           "224.0.0.0/3",
-          "ddcc:5175:7234::/48",
+          "dd4c:6798:a84f::/48",
           "ff00::/8",
           "fe80::/10"
         ],
@@ -308,7 +313,7 @@
         "ip_cidr": [
           "192.168.0.0/16",
           "224.0.0.0/3",
-          "ddcc:5175:7234::/48",
+          "dd4c:6798:a84f::/48",
           "ff00::/8",
           "fe80::/10"
         ],
@@ -320,7 +325,7 @@
         "ip_cidr": [
           "192.168.0.0/16",
           "224.0.0.0/3",
-          "ddcc:5175:7234::/48",
+          "dd4c:6798:a84f::/48",
           "ff00::/8",
           "fe80::/10"
         ],
@@ -855,7 +860,7 @@
     {
       "tag": "proxy-provider-client",
       "headers": {
-        "User-Agent": "clash-verge/v2.5.2"
+        "User-Agent": "clash-verge/v2.5.10"
       },
       "detour": "proxy-init"
     }
